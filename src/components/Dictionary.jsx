@@ -254,9 +254,9 @@ export default function Dictionary() {
                 <div className="flex items-start gap-6 mb-8">
                   <div className="flex-1">
                     <h1 className="text-4xl font-extrabold">{wordData.word}</h1>
-                    {wordData.voice && (
+                    {wordData.phonetic && (
                       <div className="mt-2 italic" style={{ color: "#a445ed" }}>
-                        {wordData.voice}
+                        {wordData.phonetic}
                       </div>
                     )}
                   </div>
